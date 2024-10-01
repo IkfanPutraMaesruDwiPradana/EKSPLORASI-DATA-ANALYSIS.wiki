@@ -62,6 +62,22 @@ Data columns (total 7 columns):
 dtypes: float64(6), object(1)
 memory usage: 12.4+ KB
 ```
+## Filter Data
+cek 5 column paling atas
+``` python
+df.head()
+```
+## Cek nama column
+``` python
+df.columns = df.columns.str.strip()
+df.columns
+```
+output : 
+```
+Index(['Provinsi', 'Tahun', 'Produksi', 'Luas Panen', 'Curah hujan',
+       'Kelembapan', 'Suhu rata-rata'],
+      dtype='object')
+```
 ## Cek nilai duplikat
 ``` python
 df.duplicated().sum()
@@ -77,7 +93,7 @@ output :
 unique_Provinsi = df['Provinsi'].unique()
 print("Nilai unik di kolom 'Provinsi':", unique_Provinsi)
 
-# Memeriksa nilai unik di kolom 'Tahun'
+## Memeriksa nilai unik di kolom 'Tahun'
 unique_Tahun = df['Tahun'].unique()
 print("Nilai unik di kolom 'Tahun':", unique_Tahun)
 ```
@@ -88,3 +104,28 @@ Nilai unik di kolom 'Provinsi': ['Aceh' 'Sumatera Utara' 'Sumatera Barat' 'Riau'
 Nilai unik di kolom 'Tahun': [1993 1994 1996 1997 1998 1999 2000 2001 2004 2005 2006 2007 2008 2009
  2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 1995 2002 2003]
 ```
+
+## Visualisasi nilai unik
+``` python
+# Menghitung jumlah nilai unik di kolom 'Provinsi' dan 'Tahun'
+provinsi_counts = df['Provinsi'].value_counts()
+tahun_counts = df['Tahun'].value_counts()
+
+# Membuat visualisasi bar chart untuk jumlah nilai unik di kolom 'Provinsi'
+plt.figure(figsize=(10, 6))
+sns.barplot(x=provinsi_counts.index, y=provinsi_counts.values)
+plt.xticks(rotation=90)
+plt.title('Jumlah Unik Provinsi')
+plt.xlabel('Provinsi')
+plt.ylabel('Jumlah')
+plt.show()
+
+# Membuat visualisasi bar chart untuk jumlah nilai unik di kolom 'Tahun'
+plt.figure(figsize=(17, 8))
+sns.barplot(x=tahun_counts.index, y=tahun_counts.values)
+plt.title('Jumlah Unik Tahun')
+plt.xlabel('Tahun')
+plt.ylabel('Jumlah')
+plt.show()
+```
+
