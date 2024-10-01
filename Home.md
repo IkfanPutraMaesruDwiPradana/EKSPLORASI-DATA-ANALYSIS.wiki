@@ -144,4 +144,38 @@ plt.xlabel('Tahun')
 plt.ylabel('Jumlah')
 plt.show()
 ```
+## Membuat Box Plots
+```
+# Set ukuran figure agar lebih mudah dibaca
+plt.figure(figsize=(12, 8))
 
+# Membuat boxplot untuk setiap kolom numerik berdasarkan kategori Provinsi
+sns.boxplot(x='Provinsi', y='Produksi', data=df)
+plt.xticks(rotation=90)
+plt.title('Boxplot Produksi Berdasarkan Provinsi')
+plt.show()
+
+plt.figure(figsize=(12, 8))
+sns.boxplot(x='Provinsi', y='Luas Panen', data=df)
+plt.xticks(rotation=90)
+plt.title('Boxplot Luas Panen Berdasarkan Provinsi')
+plt.show()
+
+plt.figure(figsize=(12, 8))
+sns.boxplot(x='Provinsi', y='Curah hujan', data=df)
+plt.xticks(rotation=90)
+plt.title('Boxplot Curah Hujan Berdasarkan Provinsi')
+plt.show()
+
+plt.figure(figsize=(12, 8))
+sns.boxplot(x='Provinsi', y='Kelembapan', data=df)
+plt.xticks(rotation=90)
+plt.title('Boxplot Kelembapan Berdasarkan Provinsi')
+plt.show()
+
+plt.figure(figsize=(12, 8))
+sns.boxplot(x='Provinsi', y='Suhu rata-rata', data=df)
+plt.xticks(rotation=90)
+plt.title('Boxplot Suhu Rata-Rata Berdasarkan Provinsi')
+plt.show()
+```
