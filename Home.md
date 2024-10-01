@@ -87,6 +87,13 @@ df.isna().sum()
 df=df.dropna()
 df
 ```
+
+## Rubah tipe data tahun float ke int
+```
+df['Tahun'] = df['Tahun'].astype(int)
+df
+```
+
 ## Cek nilai duplikat
 ``` python
 df.duplicated().sum()
