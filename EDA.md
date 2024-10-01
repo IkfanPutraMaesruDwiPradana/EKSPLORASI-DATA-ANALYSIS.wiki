@@ -79,17 +79,17 @@ Index(['Provinsi', 'Tahun', 'Produksi', 'Luas Panen', 'Curah hujan',
       dtype='object')
 ```
 ## Cek Missing Value
-```
+```python
 df.isna().sum()
 ```
 ## Hapus Missing Value
-```
+```python
 df=df.dropna()
 df
 ```
 
 ## Rubah tipe data tahun float ke int
-```
+```python
 df['Tahun'] = df['Tahun'].astype(int)
 df
 ```
