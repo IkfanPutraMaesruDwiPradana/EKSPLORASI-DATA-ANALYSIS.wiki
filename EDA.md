@@ -145,7 +145,7 @@ plt.ylabel('Jumlah')
 plt.show()
 ```
 ## Membuat Box Plots
-```
+```python
 # Set ukuran figure agar lebih mudah dibaca
 plt.figure(figsize=(12, 8))
 
@@ -177,5 +177,21 @@ plt.figure(figsize=(12, 8))
 sns.boxplot(x='Provinsi', y='Suhu rata-rata', data=df)
 plt.xticks(rotation=90)
 plt.title('Boxplot Suhu Rata-Rata Berdasarkan Provinsi')
+plt.show()
+```
+
+## Korelasi setiap column
+```python
+# Membuat DataFrame dengan hanya kolom numerik yang relevan
+kolom_numerik = ['Produksi', 'Luas Panen', 'Curah hujan', 'Kelembapan', 'Suhu rata-rata']
+df_numerik = df[kolom_numerik]
+
+# Menghitung matriks korelasi
+corr_matrix = df_numerik.corr()
+
+# Visualisasi korelasi menggunakan heatmap
+plt.figure(figsize=(8, 6))
+sns.heatmap(corr_matrix, annot=True, cmap='coolwarm', vmin=-1, vmax=1, linewidths=0.5)
+plt.title('Correlation Matrix')
 plt.show()
 ```
