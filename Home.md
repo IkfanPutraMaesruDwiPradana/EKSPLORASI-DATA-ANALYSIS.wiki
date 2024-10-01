@@ -42,7 +42,7 @@ Pengambilan data diperoleh melalui website BPS pada kategori tanaman pangan utam
 df= pd.read_csv('Data_Tanaman_Padi_Sumatera.csv')
 df
 ```
-# Informasi Data
+## Informasi Data
 ``` python
 df.info()
 ```
@@ -62,3 +62,13 @@ Data columns (total 7 columns):
 dtypes: float64(6), object(1)
 memory usage: 12.4+ KB
 ```
+## Cek nilai duplikat
+``` python
+df.duplicated().sum()
+```
+output : 
+
+``` output
+0
+```
+## Cek nilai unik Pr
