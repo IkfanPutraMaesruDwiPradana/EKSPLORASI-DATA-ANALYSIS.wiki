@@ -78,6 +78,15 @@ Index(['Provinsi', 'Tahun', 'Produksi', 'Luas Panen', 'Curah hujan',
        'Kelembapan', 'Suhu rata-rata'],
       dtype='object')
 ```
+## Cek Missing Value
+```
+df.isna().sum()
+```
+## Hapus Missing Value
+```
+df=df.dropna()
+df
+```
 ## Cek nilai duplikat
 ``` python
 df.duplicated().sum()
