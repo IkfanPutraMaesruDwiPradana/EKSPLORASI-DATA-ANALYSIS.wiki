@@ -31,11 +31,34 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 ```
 ## IMPORT DATA
-Data diambil di kagle
+### sumber data
 ``` web
 https://www.kaggle.com/datasets/ardikasatria/datasettanamanpadisumatera/data
 ```
+### Deskripsi Data
+Pengambilan data diperoleh melalui website BPS pada kategori tanaman pangan utama dari 8 provinsi di pulau Sumatera yaitu Nanggroe Aceh Darussalam (NAD), Sumatera Utara, Riau, Jambi, Sumatera Selatan, Bengkulu dan Lampung. Data yang digunakan adalah data dari tahun 1993 hingga tahun 2020 untuk dataset padi. Data memuat hasil produksi tahunan dan luas panen atau luas lahan. Kemudian data perubahan cuaca diperoleh melalui website BMKG untuk data harian curah hujan, kelembapan, dan temperatur rata-rata atau suhu rata-rata dari tahun 1993 hingga tahun 2020.
+
 ``` python
 df= pd.read_csv('Data_Tanaman_Padi_Sumatera.csv')
 df
+```
+# Informasi Data
+``` python
+df.info()
+```
+``` output
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 224 entries, 0 to 223
+Data columns (total 7 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   Provinsi        219 non-null    object 
+ 1   Tahun           220 non-null    float64
+ 2   Produksi        218 non-null    float64
+ 3   Luas Panen      221 non-null    float64
+ 4   Curah hujan     220 non-null    float64
+ 5   Kelembapan      219 non-null    float64
+ 6   Suhu rata-rata  220 non-null    float64
+dtypes: float64(6), object(1)
+memory usage: 12.4+ KB
 ```
