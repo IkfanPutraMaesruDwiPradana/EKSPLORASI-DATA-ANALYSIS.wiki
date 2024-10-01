@@ -30,3 +30,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 ```
+## IMPORT DATA
+Data diambil di kagle
+``` web
+https://www.kaggle.com/datasets/ardikasatria/datasettanamanpadisumatera/data
+```
+``` python
+df= pd.read_csv('Data_Tanaman_Padi_Sumatera.csv')
+df
+```
