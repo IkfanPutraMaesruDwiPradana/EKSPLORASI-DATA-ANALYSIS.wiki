@@ -136,6 +136,7 @@ plt.xlabel('Provinsi')
 plt.ylabel('Jumlah')
 plt.show()
 
+
 # Membuat visualisasi bar chart untuk jumlah nilai unik di kolom 'Tahun'
 plt.figure(figsize=(17, 8))
 sns.barplot(x=tahun_counts.index, y=tahun_counts.values)
